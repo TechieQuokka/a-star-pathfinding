@@ -1,0 +1,33 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+*.exe
+astar
+astar.exe
+
+# Build directory
+obj/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# Core dumps
+core
+*.core

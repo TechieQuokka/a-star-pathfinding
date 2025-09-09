@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\Users\\seung\\.claude\")",
+      "Read(//c/Users/seung/.claude/commands/**)",
+      "Bash(dir \"C:\\Users\\seung\\.claude\\commands\")",
+      "Bash(dir \"C:\\Users\\seung\\.claude\\commands\\sc\")",
+      "Bash(claude config list)",
+      "Bash(dir \"C:\\Users\\seung\\.claude\\ide\")",
+      "Bash(dir \"C:\\Users\\seung\\.claude\\hooks\")",
+      "Bash(claude mcp:*)",
+      "Read(//c/Users/seung/**)",
+      "Bash(claude config --help)",
+      "WebSearch",
+      "Bash(claude --version)",
+      "Bash(copy:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(pip install:*)",
+      "Bash(SuperClaude install)",
+      "Bash(SuperClaude install --quick --non-interactive)",
+      "Bash(SuperClaude install:*)",
+      "Bash(mkdir:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
